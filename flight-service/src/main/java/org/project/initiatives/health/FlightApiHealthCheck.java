@@ -5,8 +5,8 @@ import org.eclipse.microprofile.health.HealthCheck;
 import org.eclipse.microprofile.health.HealthCheckResponse;
 import org.eclipse.microprofile.health.Readiness;
 import org.project.initiatives.FlightPoller;
-import org.project.initiatives.chaos.ChaosState;
-import org.project.initiatives.chaos.Fault;
+import org.project.initiatives.chaos.model.ChaosState;
+import org.project.initiatives.chaos.model.Fault;
 
 /** Is the flight data source reachable? Based on the outcome of the last poll. */
 @ApplicationScoped

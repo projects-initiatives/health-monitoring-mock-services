@@ -2,6 +2,7 @@ package org.project.initiatives.chaos;
 
 import io.smallrye.config.ConfigMapping;
 import io.smallrye.config.WithDefault;
+import org.project.initiatives.chaos.model.Fault;
 
 import java.time.Duration;
 import java.util.List;

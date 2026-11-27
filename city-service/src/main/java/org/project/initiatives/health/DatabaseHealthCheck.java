@@ -5,8 +5,8 @@ import jakarta.transaction.Transactional;
 import org.eclipse.microprofile.health.HealthCheck;
 import org.eclipse.microprofile.health.HealthCheckResponse;
 import org.eclipse.microprofile.health.Readiness;
-import org.project.initiatives.chaos.ChaosState;
-import org.project.initiatives.chaos.Fault;
+import org.project.initiatives.chaos.model.ChaosState;
+import org.project.initiatives.chaos.model.Fault;
 import org.project.initiatives.repository.CityRepository;
 
 /** Real database ping, DOWN while the DB_DOWN fault is active. */

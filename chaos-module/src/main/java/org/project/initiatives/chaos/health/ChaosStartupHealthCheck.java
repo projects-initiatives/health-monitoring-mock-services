@@ -1,9 +1,11 @@
-package org.project.initiatives.chaos;
+package org.project.initiatives.chaos.health;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import org.eclipse.microprofile.health.HealthCheck;
 import org.eclipse.microprofile.health.HealthCheckResponse;
 import org.eclipse.microprofile.health.Startup;
+import org.project.initiatives.chaos.model.ChaosState;
+import org.project.initiatives.chaos.model.Fault;
 
 /** Driven purely by the STARTUP_DOWN fault: the startup probe goes DOWN while it is active. */
 @ApplicationScoped

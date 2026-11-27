@@ -5,7 +5,7 @@ import io.micrometer.core.instrument.MeterRegistry;
 import io.micrometer.core.instrument.Timer;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.transaction.Transactional;
-import org.project.initiatives.chaos.ChaosGuard;
+import org.project.initiatives.chaos.health.ChaosGuard;
 import org.project.initiatives.entity.City;
 import org.project.initiatives.entity.FlightRecord;
 import org.project.initiatives.repository.CityRepository;

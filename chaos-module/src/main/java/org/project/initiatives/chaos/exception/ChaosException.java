@@ -1,4 +1,7 @@
-package org.project.initiatives.chaos;
+package org.project.initiatives.chaos.exception;
+
+import org.project.initiatives.chaos.model.Fault;
+import org.project.initiatives.chaos.health.ChaosGuard;
 
 /** Thrown by {@link ChaosGuard} when a dependency is "switched off" by a fault. */
 public class ChaosException extends RuntimeException {

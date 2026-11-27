@@ -13,7 +13,7 @@ import org.eclipse.microprofile.reactive.messaging.Channel;
 import org.eclipse.microprofile.reactive.messaging.Emitter;
 import org.eclipse.microprofile.rest.client.inject.RestClient;
 import org.jboss.logging.Logger;
-import org.project.initiatives.chaos.ChaosGuard;
+import org.project.initiatives.chaos.health.ChaosGuard;
 
 import java.time.Instant;
 import java.util.ArrayList;
@@ -106,7 +106,7 @@ public class FlightPoller {
             if (out.size() >= maxPerPoll) break;
             // [0]=icao24 [1]=callsign [2]=origin_country [5]=lon [6]=lat [7]=baro_altitude [9]=velocity
             if (s.get(5).isNull() || s.get(6).isNull()) continue;
-            out.add(new FlightEvent(s.get(0).asText(), s.get(1).asText().trim(), s.get(2).asText(),
+            out.add(new FlightEvent(s.get(0).asString(), s.get(1).asString().trim(), s.get(2).asString(),
                     s.get(6).asDouble(), s.get(5).asDouble(),
                     s.get(7).isNull() ? null : s.get(7).asDouble(),
                     s.get(9).isNull() ? null : s.get(9).asDouble(), ts));

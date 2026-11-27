@@ -1,9 +1,11 @@
-package org.project.initiatives.chaos;
+package org.project.initiatives.chaos.health;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import org.eclipse.microprofile.health.HealthCheck;
 import org.eclipse.microprofile.health.HealthCheckResponse;
 import org.eclipse.microprofile.health.Readiness;
+import org.project.initiatives.chaos.model.ChaosState;
+import org.project.initiatives.chaos.model.Fault;
 
 /** Driven purely by the READINESS_DOWN fault: the readiness probe goes DOWN while it is active. */
 @ApplicationScoped

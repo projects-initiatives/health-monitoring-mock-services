@@ -13,7 +13,7 @@ import jakarta.enterprise.context.ApplicationScoped;
 import org.eclipse.microprofile.reactive.messaging.Incoming;
 import org.eclipse.microprofile.rest.client.inject.RestClient;
 import org.jboss.logging.Logger;
-import org.project.initiatives.chaos.ChaosGuard;
+import org.project.initiatives.chaos.health.ChaosGuard;
 
 import java.time.Instant;
 import java.util.concurrent.atomic.AtomicReference;

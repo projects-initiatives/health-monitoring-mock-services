@@ -1,7 +1,10 @@
-package org.project.initiatives.chaos;
+package org.project.initiatives.chaos.health;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
+import org.project.initiatives.chaos.exception.ChaosException;
+import org.project.initiatives.chaos.model.ChaosState;
+import org.project.initiatives.chaos.model.Fault;
 
 /** Call these right before touching the DB, Kafka or an external API. */
 @ApplicationScoped

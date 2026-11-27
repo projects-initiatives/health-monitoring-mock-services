@@ -1,9 +1,10 @@
-package org.project.initiatives.chaos;
+package org.project.initiatives.chaos.model;
 
 import io.micrometer.core.instrument.MeterRegistry;
 import io.quarkus.scheduler.Scheduled;
 import jakarta.enterprise.context.ApplicationScoped;
 import org.jboss.logging.Logger;
+import org.project.initiatives.chaos.ChaosConfig;
 
 import java.time.Duration;
 import java.time.Instant;

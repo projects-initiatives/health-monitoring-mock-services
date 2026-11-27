@@ -1,4 +1,4 @@
-package org.project.initiatives.chaos;
+package org.project.initiatives.chaos.resource;
 
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;
@@ -7,6 +7,10 @@ import org.eclipse.microprofile.openapi.annotations.Operation;
 import org.eclipse.microprofile.openapi.annotations.parameters.Parameter;
 import org.eclipse.microprofile.openapi.annotations.responses.APIResponse;
 import org.eclipse.microprofile.openapi.annotations.tags.Tag;
+import org.project.initiatives.chaos.ChaosConfig;
+import org.project.initiatives.chaos.ChaosScheduler;
+import org.project.initiatives.chaos.model.ChaosState;
+import org.project.initiatives.chaos.model.Fault;
 
 import java.time.Duration;
 import java.util.LinkedHashMap;

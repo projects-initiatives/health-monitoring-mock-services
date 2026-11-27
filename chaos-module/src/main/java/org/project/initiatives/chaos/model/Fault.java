@@ -1,4 +1,4 @@
-package org.project.initiatives.chaos;
+package org.project.initiatives.chaos.model;
 
 /** Failure modes that can be injected into a service. */
 public enum Fault {

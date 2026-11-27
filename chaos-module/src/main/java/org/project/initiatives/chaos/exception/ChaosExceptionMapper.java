@@ -1,4 +1,4 @@
-package org.project.initiatives.chaos;
+package org.project.initiatives.chaos.exception;
 
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
