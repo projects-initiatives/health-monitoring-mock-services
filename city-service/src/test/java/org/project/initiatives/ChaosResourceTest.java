@@ -73,4 +73,13 @@ class ChaosResourceTest {
                 .body("available", hasItem("DB_DOWN"))
                 .body("schedule.faults", not(empty()));
     }
+
+    @Test
+    void openApiDocumentsChaosEndpoints() {
+        given().get("/q/openapi?format=json").then().statusCode(200)
+                .body("paths.'/chaos'.get.summary", is("Chaos status"))
+                .body("paths.'/chaos/{fault}'.post.summary", is("Activate a fault"));
+        given().get("/q/openapi?format=json").then().statusCode(200)
+                .body("paths.'/api/records'.get.summary", is("List records"));
+    }
 }

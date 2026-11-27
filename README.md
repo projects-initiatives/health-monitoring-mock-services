@@ -77,6 +77,18 @@ Health checks by probe type:
 | city | `cities-loaded` | `database` | |
 | all (chaos-module) | `chaos-startup` | `chaos-readiness` | `chaos-liveness` |
 
+## OpenAPI
+Every service publishes its REST API as an OpenAPI 3 document, including the `/chaos` admin API:
+
+| | URL (change the port per service) |
+|---|---|
+| Spec (YAML) | `http://localhost:8083/q/openapi` |
+| Spec (JSON) | `http://localhost:8083/q/openapi?format=json` |
+| Swagger UI | `http://localhost:8083/q/swagger-ui` |
+
+Flight and weather only expose `/chaos` over REST (their real work is Kafka), city-service also documents `/api/*`.
+Swagger UI is also available in the built jar (`quarkus.swagger-ui.always-include=true`), so it can be used with the packaged services too.
+
 ## City-service data API
 `GET /api/records?city=Zurich&page=0&size=20`, `GET /api/records/{id}`, `GET /api/cities/{name}/records`, `GET /api/stats`, `POST /api/enrich` (used by weather-service).
 
