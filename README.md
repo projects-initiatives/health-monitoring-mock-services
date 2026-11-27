@@ -112,4 +112,4 @@ Configured in each `application.properties` as plain seconds (`chaos.schedule.in
 
 In `quarkus:dev` the timings are shorter (`%dev.` overrides: first fault at 30/60/90 s, period 120 s, duration 30 s).
 Change `chaos.schedule.*-seconds` to adjust, or `chaos.schedule.enabled=false` to switch the schedule off while keeping the manual API.
-Because a dead dependency causes downstream trouble (e.g. `DB_DOWN` makes weather's `city_forward_errors_total` grow), students can practise root-cause reasoning.
+Because a dead dependency causes downstream trouble (e.g. `DB_DOWN` makes weather's `city_forward_errors_total` grow)
