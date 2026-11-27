@@ -1,6 +1,6 @@
 # Mock services for the Health Monitor assignment
 
-Three Quarkus 4 services that students monitor. They expose standard health, metrics and traces,
+Three Quarkus 4 services for monitoring. They expose standard health, metrics and traces,
 and they **fail on a schedule** so the monitor has something to detect.
 
 ![Health Monitoring Mock Services architecture](architecture.svg)
